@@ -1,16 +1,14 @@
-## Hi there 👋
+# About me 
+I'm an embedded firmware engineer with experience in building embedded systems and robust devices. Currently, I'm working in creating Oscilloscope from scratch and developing a game built on the AK Embedded Base Kit. My work focus on: 
+- C/C++ firmware development
+- Low-level programming
+- Bare metal coding in ARM architecture
+# Technologies:
+- **Languages:** C/C++, Python
+- **MCU:** STM32, ESP32
+- **Operating System:** Window 
+<div align="center">
 
-<!--
-**KimThanhNguyen-hcmus/KimThanhNguyen-hcmus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Profile Views](https://komarev.com/ghpvc/?username=caotrongphuoc&label=PROFILE+VIEWS&color=blue&style=flat-square)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
