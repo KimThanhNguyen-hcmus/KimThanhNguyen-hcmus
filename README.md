@@ -9,6 +9,6 @@ I'm an embedded firmware engineer with experience in building embedded systems a
 - **Operating System:** Window 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=caotrongphuoc&label=PROFILE+VIEWS&color=blue&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=KimThanhNguyen-hcmus&label=PROFILE+VIEWS&color=blue&style=flat-square)
 
 </div>
